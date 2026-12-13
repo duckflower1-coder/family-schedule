@@ -23,3 +23,8 @@ npm install
 cp .env.example .env.local   # 값 채우기
 npm run dev
 ```
+
+## 배포
+Vercel 프로젝트 `family-schedule` 이 이 저장소에 연결되어 있습니다.
+- `main` 에 push → 실제 사이트(production) 자동 배포
+- 다른 브랜치 push / PR → 미리보기(preview) 주소 자동 생성
